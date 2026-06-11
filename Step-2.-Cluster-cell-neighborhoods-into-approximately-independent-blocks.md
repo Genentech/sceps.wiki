@@ -16,7 +16,7 @@ We provide a Python command line tool to cluster cell neighborhoods into approxi
 
 # Input used for cell neighborhood clustering
 
-The clustering tool (`sceps_cluster_neighborhood.py`) should be applied to the same single-cell RNA-seq data analyzed by scEPS in [1. Estimate scEPS statistics at each individual cell neighborhood](https://code.roche.com/shih43/sceps_tool/-/wikis/Step-1.-Estimate-scEPS-statistics-at-each-individual-cell-neighborhood). However, the clustering tool only uses the batch harmonized k-NN graph for the cells. The user may reduce memory usage in this step, by removing `adata.X` from the single-cell data.
+The clustering tool (`sceps_cluster_neighborhood.py`) should be applied to the same single-cell RNA-seq data analyzed by scEPS in [1. Estimate scEPS statistics at each individual cell neighborhood](https://github.com/Genentech/sceps/wiki/Step-1.-Estimate-scEPS-statistics-at-each-individual-cell-neighborhood). However, the clustering tool only uses the batch harmonized k-NN graph for the cells. The user may reduce memory usage in this step, by removing `adata.X` from the single-cell data.
 
 # Examples ways to run the cell neighborhood clustering tool
 
