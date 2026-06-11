@@ -28,7 +28,7 @@ MAGMA=<path to the MAGMA package>/magma
 # Mapping SNP to genes using MAGMA
 WINDOW=<upstream window size>,<downstream window size>	          # By default, WINDOW=10,10
 SNP_LOC=<prefix to a reference panel plink file across all SNPs>
-GENE_LOC=<a gene annotation file>			          # Provide Entrez ID, chromosome number, start base pair, stop base pair, strand, gene symbol
+GENE_LOC=<a gene annotation file>			                # Provide Entrez ID, chromosome number, start base pair, stop base pair, strand, gene symbol
 ANNOT_OUT=<MAGMA annotation output file name>
 
 $MAGMA \
