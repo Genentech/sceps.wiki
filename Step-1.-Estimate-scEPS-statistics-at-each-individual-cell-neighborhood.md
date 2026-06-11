@@ -14,7 +14,7 @@ The first step in a scEPS analysis is to estimate the scEPS $d$, $\omega^2_{gwas
 
 scEPS requires the following as input:
 
-- (required) A text file containing the MAGMA association statistics for each gene. The file should contain a `GENE` column, which contains gene symbols or IDs that match those used in the single-cell data. The file should also contain a `ZSTAT` column, which represent the MAGMA association statistics from [step 0a](https://code.roche.com/shih43/sceps_tool/-/wikis/Step-0a.-Obtain-gene-level-MAGMA-association-statistics).
+- (required) A text file containing the MAGMA association statistics for each gene. The file should contain a `GENE` column, which contains gene symbols or IDs that match those used in the single-cell data. The file should also contain a `ZSTAT` column, which represent the MAGMA association statistics from [step 0a](https://github.com/Genentech/sceps/wiki/Step-0a.-Obtain-gene-level-MAGMA-association-statistics).
 
 - (required) A single-cell data in h5ad format. The single-cell data should contain at least 20 donors showing variations in their disease phenotype.
 
