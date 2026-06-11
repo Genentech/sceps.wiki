@@ -14,11 +14,11 @@ We provide a tool, `sceps_aggregate.py`, for calculating the average scEPS stati
 
 The tool, `sceps_aggregate.py`, for aggregating scEPS statistics requires the following input:
 
-- Outputs from [1. Estimate scEPS statistics at each individual cell neighborhood](https://code.roche.com/shih43/sceps_tool/-/wikis/Step-1.-Estimate-scEPS-statistics-at-each-individual-cell-neighborhood).
+- Outputs from [1. Estimate scEPS statistics at each individual cell neighborhood](https://github.com/Genentech/sceps/wiki/Step-1.-Estimate-scEPS-statistics-at-each-individual-cell-neighborhood).
 
-- A data frame in text file format, containing the mapping of each cell neighborhood (indexed by individual cells) to their approximately independent cell neighborhood blocks. (This is the output from [2. Cluster cell neighborhoods into approximately independent blocks](https://code.roche.com/shih43/sceps_tool/-/wikis/Step-2.-Cluster-cell-neighborhoods-into-approximately-independent-blocks).)
+- A data frame in text file format, containing the mapping of each cell neighborhood (indexed by individual cells) to their approximately independent cell neighborhood blocks. (This is the output from [2. Cluster cell neighborhoods into approximately independent blocks](https://github.com/Genentech/sceps/wiki/Step-2.-Cluster-cell-neighborhoods-into-approximately-independent-blocks).)
 
-- The same single-cell RNA-seq data analyzed by scEPS in [1. Estimate scEPS statistics at each individual cell neighborhood](https://code.roche.com/shih43/sceps_tool/-/wikis/Step-1.-Estimate-scEPS-statistics-at-each-individual-cell-neighborhood). The user may reduce memory usage by removing `adata.X`, which is not used here.
+- The same single-cell RNA-seq data analyzed by scEPS in [1. Estimate scEPS statistics at each individual cell neighborhood](https://github.com/Genentech/sceps/wiki/Step-1.-Estimate-scEPS-statistics-at-each-individual-cell-neighborhood). The user may reduce memory usage by removing `adata.X`, which is not used here.
 
 # Example script to run the tool for aggregating scEPS statistics
 
