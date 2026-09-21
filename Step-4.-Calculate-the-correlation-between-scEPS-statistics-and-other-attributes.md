@@ -1,6 +1,6 @@
 # Overview
 
-We provide a tool, `sceps_corr.py`, for calculating the correlation between scEPS statistics with gene expression across cells, which index cell neighborhoods. Below, we will go over:
+We provide a tool, `sceps-corr`, for calculating the correlation between scEPS statistics with gene expression across cells, which index cell neighborhoods. Below, we will go over:
 
 - [Input required for running the tool](#input-required-for-running-the-tool)
 
@@ -25,7 +25,7 @@ This tool requires the following data as input:
 The following shell script calculates the correlation (Spearman's $\rho$) between the expression of each gene with scEPS statistics across all cells.
 
 ```shell
-python <path to the scEPS package>/sceps_corr.py \
+sceps-corr \
     --adata <single-cell data containing log-noramlized gene expression matrix> \
     --sceps-result <estimated scEPS statistics across all the cell neighborhoods> \
     --gene-id-col <column in adata.var representing gene ID/symbol> \
@@ -44,7 +44,7 @@ python <path to the scEPS package>/sceps_corr.py \
 The following shell script calculates the correlation (Spearman's $\rho$) between the expression of each gene with scEPS statistics across cells of a particular cell type.
 
 ```shell
-python <path to the scEPS package>/sceps_corr.py \
+sceps-corr \
     --adata <single-cell data containing log-noramlized gene expression matrix> \
     --sceps-result <estimated scEPS statistics across all the cell neighborhoods> \
     --gene-id-col <column in adata.var representing gene ID/symbol> \
@@ -62,7 +62,7 @@ python <path to the scEPS package>/sceps_corr.py \
 By default, we don't provide test statistics, testing the significance of the correlations, because it's difficult to derive a test that accounts for the correlations in both the scEPS statistics and the gene expression across cells. Nevertheless, we allow the user to obtain a test statistics, by bootstrapping across approximately indepdent neighborhood blocks (see example script below). However, the user should be cautious when interpreting the test statistics.
 
 ```shell
-python <path to the scEPS package>/sceps_corr.py \
+sceps-corr \
     --adata <single-cell data containing log-noramlized gene expression matrix> \
     --sceps-result <estimated scEPS statistics across all the cell neighborhoods> \
     --gene-id-col <column in adata.var representing gene ID/symbol> \
@@ -79,7 +79,7 @@ python <path to the scEPS package>/sceps_corr.py \
 
 # Explanation of the output
 
-The typical shell script to run `sceps_corr.py` would create a text file with the following columns:
+The typical shell script to run `sceps-corr` would create a text file with the following columns:
 
 | Column name| Description |
 | ----------- | ----------- |

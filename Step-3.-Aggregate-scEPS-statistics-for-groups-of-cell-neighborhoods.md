@@ -1,6 +1,6 @@
 # Overview
 
-We provide a tool, `sceps_aggregate.py`, for calculating the average scEPS statistics and standard errors acorss a group (e.g., a cell type) of cell neighborhoods. The tool uses statistical block bootstrap approach for calculating the standard errors. Below, we will go over:
+We provide a tool, `sceps-aggregate`, for calculating the average scEPS statistics and standard errors acorss a group (e.g., a cell type) of cell neighborhoods. The tool uses statistical block bootstrap approach for calculating the standard errors. Below, we will go over:
 
 - [Input required for aggregating scEPS statistics](#input-required-for-aggregating-sceps-statistics)
 
@@ -12,7 +12,7 @@ We provide a tool, `sceps_aggregate.py`, for calculating the average scEPS stati
 
 # Input required for aggregating scEPS statistics
 
-The tool, `sceps_aggregate.py`, for aggregating scEPS statistics requires the following input:
+The tool, `sceps-aggregate`, for aggregating scEPS statistics requires the following input:
 
 - Outputs from [1. Estimate scEPS statistics at each individual cell neighborhood](https://github.com/Genentech/sceps/wiki/Step-1.-Estimate-scEPS-statistics-at-each-individual-cell-neighborhood).
 
@@ -22,10 +22,10 @@ The tool, `sceps_aggregate.py`, for aggregating scEPS statistics requires the fo
 
 # Example script to run the tool for aggregating scEPS statistics
 
-We provide an example shell script to run `sceps_aggregate.py` below.
+We provide an example shell script to run `sceps-aggregate` below.
 
 ```python
-python <path to the scEPS package>/sceps_aggregate.py \
+sceps-aggregate \
     --prefix <a regular expression for the output in step 1> \
     --adata <path to single-cell data> \
     --cell-id-col <column in adata.obs representing cell ID> \
@@ -37,7 +37,7 @@ python <path to the scEPS package>/sceps_aggregate.py \
 The example script above aggregates scEPS statistics for each cell type that can be found in the cell-type columns of the `adata.obs` object, specified by the `--cell-type-col` flag. The user may also aggregate scEPS statistics across all cell neighborhoods by leaving `--cell-type-col` empty (see below).
 
 ```python
-python <path to the scEPS package>/sceps_aggregate.py \
+sceps-aggregate \
     --prefix <a regular expression for the output in step 1> \
     --adata <path to single-cell data> \
     --cell-id-col <column in adata.obs representing cell ID> \

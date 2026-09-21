@@ -16,14 +16,14 @@ We provide a Python command line tool to cluster cell neighborhoods into approxi
 
 # Input used for cell neighborhood clustering
 
-The clustering tool (`sceps_cluster_neighborhood.py`) should be applied to the same single-cell RNA-seq data analyzed by scEPS in [1. Estimate scEPS statistics at each individual cell neighborhood](https://github.com/Genentech/sceps/wiki/Step-1.-Estimate-scEPS-statistics-at-each-individual-cell-neighborhood). However, the clustering tool only uses the batch harmonized k-NN graph for the cells. The user may reduce memory usage in this step, by removing `adata.X` from the single-cell data.
+The clustering tool (`sceps-cluster-neighborhood`) should be applied to the same single-cell RNA-seq data analyzed by scEPS in [1. Estimate scEPS statistics at each individual cell neighborhood](https://github.com/Genentech/sceps/wiki/Step-1.-Estimate-scEPS-statistics-at-each-individual-cell-neighborhood). However, the clustering tool only uses the batch harmonized k-NN graph for the cells. The user may reduce memory usage in this step, by removing `adata.X` from the single-cell data.
 
 # Examples ways to run the cell neighborhood clustering tool
 
 The following code snippet is a typical example shell script to run the neighborhood clustering tool under default settings.
 
 ```shell
-python <path to the scEPS package>/sceps_cluster_neighborhood.py \
+sceps-cluster-neighborhood \
     --adata <path to single-cell data> \
     --cell-id-col <column in adata.obs representing cell ID> \
     --donor-id-col <column in adata.obs representing donor ID> \
@@ -34,7 +34,7 @@ python <path to the scEPS package>/sceps_cluster_neighborhood.py \
 
 # Explanation of the output
 
-After `sceps_cluster_neighborhood.py` runs successfully, a data frame with file name specified by the `--out` flag will be saved as a text file. Each row of the data frame represents a mapping from a cell neighborhood (indexed by cells) to an approximately independent cluster. The data frame has the following columns:
+After `sceps-cluster-neighborhood` runs successfully, a data frame with file name specified by the `--out` flag will be saved as a text file. Each row of the data frame represents a mapping from a cell neighborhood (indexed by cells) to an approximately independent cluster. The data frame has the following columns:
 
 ```
 <cell ID>      sceps.neighborhood_cluster

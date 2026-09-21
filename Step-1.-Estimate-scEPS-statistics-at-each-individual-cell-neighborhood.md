@@ -1,6 +1,6 @@
 # Overview
 
-The first step in a scEPS analysis is to estimate the scEPS $d$, $\omega^2_{gwas}$, $\omega^2_{ctrl}$, $\omega^2_{rest}$, $\omega^2_{overall}$ statistics for each cell neighborhood, using `sceps.py`. Here, we will go over:
+The first step in a scEPS analysis is to estimate the scEPS $d$, $\omega^2_{gwas}$, $\omega^2_{ctrl}$, $\omega^2_{rest}$, $\omega^2_{overall}$ statistics for each cell neighborhood, using `sceps`. Here, we will go over:
 
 - [Input required to run scEPS](#input-required-to-run-sceps)
 
@@ -29,7 +29,7 @@ scEPS requires the following as input:
 The following code snippet is a typical example shell script to run scEPS under default settings.
 
 ```shell
-python <path to scEPS package>/sceps.py \
+sceps \
     --adata <path to single-cell data> \
     --cell-id-col <column in adata.obs representing cell ID> \
     --gene-id-col <column in adata.var representing gene ID/symbol> \
@@ -68,7 +68,7 @@ If the phenotype is not stored in the single-cell h5ad file, the user can provid
 The following is an example shell script to analyze phenotype saved in an external text file.
 
 ```shell
-python <path to scEPS package>/sceps.py \
+sceps \
     --adata <path to single-cell data> \
     --cell-id-col <column in adata.obs representing cell ID> \
     --gene-id-col <column in adata.var representing gene ID/symbol> \
@@ -92,10 +92,7 @@ Here, the `--pheno-file` flag is used to specify the external phenotype file, wh
 We also allow the user to call scEPS functions from within Python, instead of from command line. The following code snippet provides an example of how to do this. Briefly, we provide a function, `create_sceps_default_args`, to specify the default/recommended settings to run scEPS. The users can provide additional settings, including input files, cell IDs, and gene symbols, etc., by modifying the `args` object.
 
 ```python
-import sys
-sys.path.append('/path/to/sceps_tool')
-
-from src.sceps_core import *
+from sceps.sceps_core import *
 
 # Create args with required arguments and default settings to run scEPS
 args = create_sceps_default_args(adata='/path/to/the/single/cell/data',

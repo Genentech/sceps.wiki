@@ -10,6 +10,14 @@ scEPS assumes that the input single-cell data is already batch harmonized and th
 
 We provide an example script to preprocess scRNA-seq data in `misc/preprocess_scdata.py` (also see below).
 
+This script uses [harmonypy](https://github.com/slowkow/harmonypy) for batch integration, which is not installed as part of the base scEPS dependencies. It is available as an optional extra:
+
+```shell
+pip install "sceps[preprocess]"
+```
+
+Note that this script is provided as a starting point rather than as part of the scEPS command-line workflow; it is expected that the user will adapt the QC thresholds and integration settings to their own data.
+
 ```python
 import scanpy as sc
 import scanpy.external as sce
