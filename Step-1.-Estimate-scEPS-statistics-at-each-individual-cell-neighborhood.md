@@ -259,7 +259,7 @@ The following options are used to specify how scEPS determines the list of contr
 | `--num-expr-bins` | integer, optional, 10 by default | This is used to specify the number of bins for binning all the genes based on their mean expression. The default is 10. |
 | `--num-control-gene-set` | integer, optional, 1 by default | This is used to specify the number of control gene sets. This should be set to 1 in general.
 | `--num-control-gene-set-testing` | integer, optional, 0 by default | This is used to specify the number of control gene sets use for permutation-based testing. By default, this number is set to 0. |
-| If `--match-expr-std` | bool, optional, `False` by default | is specified, scEPS will also match the standard deviation of the gene expression of the control genes with that of GWAS genes. |
+| `--match-expr-std` | bool, optional, `False` by default | If specified, scEPS will also match the standard deviation of the gene expression of the control genes with that of GWAS genes. |
 
 ## Estimation related options
 
@@ -305,7 +305,7 @@ The following are some miscellaneous options.
 | `--seed` | integer, optional, 0 by default | This is used to specify the seed for the random number generator. By default, this is set to 0.|
 |`--sample-frac` | float, optional, 1.0 by default | This is used to down-sample the number of cell neighborhoods to analyze. By default, this is set to 1.0.|
 | `--force-rerun` | bool, optional, `False` by default | This is used to force rerun the analysis. By default, if scEPS detects the output exists, it will not perform the analysis. |
-| If `--verbose` | bool, optional, `False` by default | This is specified, scEPS will print intermediate output to the screen. |
+| `--verbose` | bool, optional, `False` by default | If specified, scEPS will print intermediate output to the screen. |
 
 ## Simulation related options
 
