@@ -38,51 +38,51 @@ This provides the four command-line tools used throughout this wiki (`sceps`, `s
 We recommend using the following directory structure for a typical scEPS analysis.
 
 ```text
-    DISEASE/
-    ├── step_0a/
-    │   ├── out/
-    │   └── run_magma.sh
-    ├── step_0b/
-    │   ├── out/
-    │   └── run_preprocess.sh
-    ├── step1/
-    │   ├── out/
-    │   └── run_step1.sh
-    ├── step2/
-    │   ├── out/
-    │   └── run_step2.sh
-    ├── step3/
-    │   ├── out/
-    │   └── step3.sh
-    ├─── step4/
-    │   ├── step4_out/
-    │   └── run_step4.sh
+DISEASE/
+├── step_0a/
+│   ├── out/
+│   └── run_magma.sh
+├── step_0b/
+│   ├── out/
+│   └── run_preprocess.sh
+├── step1/
+│   ├── out/
+│   └── run_step1.sh
+├── step2/
+│   ├── out/
+│   └── run_step2.sh
+├── step3/
+│   ├── out/
+│   └── step3.sh
+└── step4/
+    ├── step4_out/
+    └── run_step4.sh
 ```
 
 If the user chooses to perform separate scEPS analysis for each cell type in the single cell data during step 1, the user may organize the analysis as follows:
 
 ```text
-    DISEASE/
-    ├── step_0a/
-    │   ├── out/
-    │   └── run_magma.sh
-    ├── step_0b/
-    │   ├── out/
-    │   └── run_preprocess.sh
-    ├── step1/
-    │   ├── out_celltype1/
-    │   ├── out_celltype2/
-    │   ├── out_celltype3/
-    │   ├── run_step1_celltype1.sh
-    │   ├── run_step1_celltype2.sh
-    │   └── run_step1_celltype3.sh
-    ├── step2/
-    │   ├── out/
-    │   └── run_step2.sh
-    ├── step3/
-    │   ├── out/
-    │   └── step3.sh
-    ├─── step4/
-    │   ├── step4_out/
-    │   └── run_step4.sh
+DISEASE/
+├── step_0a/
+│   ├── out/
+│   └── run_magma.sh
+├── step_0b/
+│   ├── out/
+│   └── run_preprocess.sh
+├── step1/
+│   ├── out_celltype1/
+│   ├── out_celltype2/
+│   ├── out_celltype3/
+│   ├── run_step1_celltype1.sh
+│   ├── run_step1_celltype2.sh
+│   └── run_step1_celltype3.sh
+├── step2/
+│   ├── out/
+│   └── run_step2.sh
+├── step3/
+│   ├── out/
+│   └── step3.sh
+└── step4/
+    ├── step4_out/
+    └── run_step4.sh
 ```
